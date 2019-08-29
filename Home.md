@@ -4,8 +4,8 @@ For instructions about how to build the project and a few extra information, con
 
 This wiki will mainly focus on detailed functionalities, and above all on input and output processes.
 
-1. The SmartGovLez CLI
-1. Inputs
+1. [The SmartGovLez CLI](cli)
+1. [Inputs](inputs/inputs)
    1. OSM data
    1. Establishments
    1. COPERT data
