@@ -12,7 +12,7 @@ This wiki will mainly focus on detailed functionalities, and above all on input 
    1. COPERT data
    1. [COPERT profiles](inputs/COPERT-Profiles)
 1. Outputs
-   1. Raw outputs
+   1. [Standard outputs](outputs/Standard-Outputs)
    1. Tile map generation
 
 

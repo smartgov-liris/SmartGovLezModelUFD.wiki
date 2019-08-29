@@ -22,11 +22,11 @@ Nodes are written in the following format :
 ]
 ```
 
-- "id" : OSM node id
-- "outgoingArcs" : list of outgoing arcs ids
-- "incomingArcs" : list of incoming arcs ids
-- "road" : id of the OSM *way* to which this node belongs to
-- "position" : geographical position in latitude / longitude
+- `id` : OSM node id
+- `outgoingArcs` : list of outgoing arcs ids
+- `incomingArcs` : list of incoming arcs ids
+- `road` : id of the OSM *way* to which this node belongs to
+- `position` : geographical position in latitude / longitude
 
 Notice the differences with the [OSM nodes input
 file](https://github.com/smartgov-liris/SmartGovSimulator/wiki/Osm-Data#nodes-file).
@@ -139,5 +139,17 @@ Where values are given in **g/s** for each pollutant.
    - `[vehicle id]` : id used to identify the vehicle in the establishment
 	   (**only usable by establishment**)
       - `id` : vehicle id (same as key)
-	  - `field` : `value`, COPERT characteristics
+      - `field` : `value`, [COPERT
+		  characteristics](https://smartgov-liris.github.io/SmartGovLezModel/org/liris/smartgov/lez/core/copert/fields/package-frame.html)
 - `rounds` : establishment rounds
+   - `[vehicle id]` : id of the vehicle that must perform this round
+      - `establishments` : ordered list of establishment ids to deliver,
+		  without the origin establishment (start and end point of the round)
+      - `initialWeight` : initial goods weight. Not used currently.
+
+`fleet` and `rounds` are void when the establishment is not the origin of any
+round.
+
+Notice the differences with the [establishments input
+file](../inputs/Establishments#establishments-json-input-file-format), mainly
+due to the OSM integration and the fleet generation.
