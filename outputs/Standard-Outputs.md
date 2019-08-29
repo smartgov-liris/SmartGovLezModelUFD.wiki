@@ -3,7 +3,7 @@ Jackson](https://github.com/smartgov-liris/SmartGovSimulator/wiki/Running-simula
 and so the natural and priviledge output is the JSON format.
 
 The SmartGovLezModel provides a few standard outputs, that are produced by the
-[init](../The-SmartGovLez-CLI#init) and [run](../The-SmartGovLez-CLI#init)
+[init](The-SmartGovLez-CLI#init) and [run](The-SmartGovLez-CLI#init)
 tasks.
 
 
