@@ -74,7 +74,7 @@ Here is the general form of a COPERT profile :
 # Example
 
 Here is an example COPERT Profile :
-> Please not that this is *NOT* the final input profiles, see the
+> Please **do not** try to use this directly as an input profile, see the
 > [Profiles](#Profiles) section.
 ```json
 {
