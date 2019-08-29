@@ -103,12 +103,12 @@ of each round) is computed : if, for some reason, a path can't be built, errors
 will be thrown.
 
 This task takes as input a valid [configuration
-file](inputs/Configuration-File). If the option is not specify, the task will
+file](Configuration-File). If the option is not specify, the task will
 look for a `config.properties` file in the current working directory.
 
 All the entries should obviously point to valid input files, as specified in
-the [configuration file documentation](inputs/Configuration-File). Only the
+the [configuration file documentation](Configuration-File). Only the
 `lez` field is optional, is the selected `scenario` is `NoLezDeliveries`.
 
-[Standard outputs](../outputs/Standard-Outputs) are finally written to the
+[Standard outputs](Standard-Outputs) are finally written to the
 `[outputDir]/init`.
