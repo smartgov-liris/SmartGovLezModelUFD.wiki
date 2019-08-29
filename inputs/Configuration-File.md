@@ -10,16 +10,19 @@ are mandatory in the case of the SmartGovLezModel.
 scenario=LezDeliveries
 
 # Input Files
+
+## OSM
 nodes=osm/nodes.json
 roads=osm/ways.json
+
+## Establishments
 establishments=establishment/establishments.json
 fleet_profiles=establishment/defaultFleetProfile.json
 
-## copert
+## COPERT
 copert_table=copert/Hot_Emissions_Parameters_France.csv
-copert_profile=copert/copert_profile.json
 
-# lez
+## LEZ
 lez=lez/lez.json
 
 # Output Files
@@ -47,4 +50,8 @@ task](https://github.com/smartgov-liris/SmartGovLezModel/wiki/The-SmartGovLez-CL
 - `establishments` : path to an [establishment input file](Establishments)
 - `fleet_profiles` : path to an [establishments COPERT fleet profiles
 	file](COPERT-Profiles)
+
+## Copert
+
+- `copert_table` : path to a .csv [COPERT table](COPERT-Data)
 
