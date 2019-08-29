@@ -22,9 +22,9 @@ system resources. For example, to allow 6GB RAM usage :
 
 `java -Xmx6g -jar SmartGovLez-MASTER.jar`
 
-From now, the command above will be mentionned simply as `smartgov-lez`.
+From now, the command above will be mentionned simply as `smartgovlez`.
 
-So running `smartgov-lez`, `smartgov-lez -h` or `smartgov-lez --help` will
+So running `smartgovlez`, `smartgovlez -h` or `smartgovlez --help` will
 display an help message about available tasks.
 
 # Tasks
@@ -47,12 +47,12 @@ tags.
 - Writes the output nodes and ways files to [nodes-file] and [ways-file]
 ```
 
-The first required task is the `road` tasks. It allows you to build the `nodes`
+The first required task is the `road` task. It allows you to build the `nodes`
 and `ways` file from a preprocessed .osm file (see the [SmartGovSimulator
 documentation](https://github.com/smartgov-liris/SmartGovSimulator/wiki/Osm-Data#preprocess-data)
 for details).
 
-more precisely, the following *highways* are kept :
+More precisely, the following *highways* are kept :
 - "motorway"
 - "trunk"
 - "primary"
