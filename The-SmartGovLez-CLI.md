@@ -74,3 +74,41 @@ See the [OSM documentation](https://wiki.openstreetmap.org/wiki/Highways) for
 more details about highways.
 
 The generated files might then be used as an input for the following processes.
+
+## Init
+```
+usage: smartgovlez [-c <file>] [-h]
+Run the initialization process, without launching the simulation.
+ -c,--config-file <file>   Input configuration file
+ -h,--help                 Displays this help message
+
+Process:
+- Loads OSM data from preprocessed nodes and ways files, specified as
+<nodes> and <roads> fields in the specified configuration.
+- Builds establishments, delivery drivers and fleets, and compute the
+shortest path of the first step of each round.
+- Writes initial nodes and arcs to <output>/init folder.
+
+Notice that this step is just a convenient way to check the initial
+configuration, but is not required before launching the "main" task, that
+will perform the initialization step anyway.
+```
+
+The `Init` task is actually optional, but can be helpful to debug OSM and
+establishments inputs. It will load and preprocess the data as if it where the
+`Run` task, but does not run any simulation.
+
+In particular, the first trajectory of each agent (to the first establishment
+of each round) is computed : if, for some reason, a path can't be built, errors
+will be thrown.
+
+This task takes as input a valid [configuration
+file](inputs/Configuration-File). If the option is not specify, the task will
+look for a `config.properties` file in the current working directory.
+
+All the entries should obviously point to valid input files, as specified in
+the [configuration file documentation](inputs/Configuration-File). Only the
+`lez` field is optional, is the selected `scenario` is `NoLezDeliveries`.
+
+[Standard outputs](../outputs/Standard-Outputs) are finally written to the
+`[outputDir]/init`.
