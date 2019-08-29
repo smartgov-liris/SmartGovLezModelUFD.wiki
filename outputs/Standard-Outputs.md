@@ -151,5 +151,5 @@ Where values are given in **g/s** for each pollutant.
 round.
 
 Notice the differences with the [establishments input
-file](../inputs/Establishments#establishments-json-input-file-format), mainly
+file](Establishments#establishments-json-input-file-format), mainly
 due to the OSM integration and the fleet generation.
