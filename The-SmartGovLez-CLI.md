@@ -111,4 +111,37 @@ the [configuration file documentation](Configuration-File). Only the
 `lez` field is optional, is the selected `scenario` is `NoLezDeliveries`.
 
 [Standard outputs](Standard-Outputs) are finally written to the
-`[outputDir]/init`.
+`[outputDir]/init` directory.
+
+## Run
+
+```
+usage: smartgovlez run [-c <file>] [-h] [-p] [-t <int>]
+Run the simutation, with the specified configuration.
+ -c,--config-file <file>   Input configuration file
+ -h,--help                 Displays this help message
+ -p,--pretty-print         Enables JSON pretty printing
+ -t,--max-ticks <int>      Max ticks
+
+Raw results are written to the <outputDir>/simulation folder.
+The simulation runs until max ticks count as been reached (default to 10
+days) or when the last round has ended.
+```
+The `run` task has the same requirements as the [init](#Init) in terms of
+configuration input, and performs exactly the same operations at start.
+
+The differences is once the initialization process is done (without errors),
+the simulation runs until the `max-ticks` count has been reach (if not specify,
+a `max-ticks` count that correspond to 10 days is applied) or when all the
+rounds [specified in
+input](Establishments#Establishments-json-input-file-format) have ended.
+
+If the `--pretty-print` option is enabled, JSON outputs will be indented,
+otherwise a compact syntax is used.
+
+[Standard outputs](Standard-Outputs) are finally written to the
+`[outputDir]/simulation` directory.
+
+Also, [Standard outputs](Standard-Outputs) are writte to the `[outputDir]/init`
+directory at the end of the initialization process, just as the [init](#Init)
+task does.
