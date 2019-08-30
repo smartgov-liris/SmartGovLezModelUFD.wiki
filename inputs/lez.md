@@ -48,6 +48,8 @@ An input LEZ is described using the following JSON format :
 An web user interface has been developed to easily draw some LEZ and generate a
 JSON file with the write format.
 
+![LEZ Example](lez.png)
+
 See the [GitHub repository](https://github.com/smartgov-liris/lez-viewer) for
 documentation. The tool is also available online at
 https://smartgov-liris.github.io/lez-viewer/ .
