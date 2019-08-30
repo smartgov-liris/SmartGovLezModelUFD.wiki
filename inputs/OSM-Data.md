@@ -10,7 +10,7 @@ check the [roads task
 documentation](The-SmartGovLez-CLI#roads).
 
 Generated files should then be used in the [input configuration
-file](Configuration-File).
+file](Configuration-File) using the `nodes` and `roads` fields.
 
 # Preprocess
 

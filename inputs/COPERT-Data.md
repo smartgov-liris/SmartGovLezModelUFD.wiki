@@ -26,3 +26,6 @@ as a .csv file.
 
 A clean table is also directly available to [download from this
 repository](https://github.com/smartgov-liris/SmartGovLezModel/blob/master/input/copert/Hot_Emissions_Parameters_France.csv).
+
+The .csv file should be reference in the [configuration
+file](Configuration-File) using the `copert_table` field.

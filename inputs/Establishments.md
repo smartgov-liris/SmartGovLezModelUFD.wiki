@@ -37,6 +37,9 @@ Establishments are described using the following format :
 - `lat` : establishment latitude
 - `lon` : establishment longitude
 
+Establishments can then be references in the [configuration
+file](Configuration-File) using the `establishments` field.
+
 # Notes
 
 ## OSM links

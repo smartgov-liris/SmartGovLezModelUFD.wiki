@@ -11,6 +11,7 @@ This wiki will mainly focus on detailed functionalities, and above all on input 
    1. [Establishments](Establishments)
    1. [COPERT data](COPERT-Data)
    1. [COPERT profiles](COPERT-Profiles)
+   1. [LEZ](lez)
 1. Outputs
    1. [Standard outputs](Standard-Outputs)
    1. Tile map generation

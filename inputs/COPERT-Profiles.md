@@ -175,3 +175,6 @@ The final input profile should have the following format :
 
 A complete example COPERT input profile can be found on [this
 repository](https://github.com/smartgov-liris/SmartGovLezModel/blob/master/input/establishment/defaultFleetProfile.json).
+
+The final input should be reference in the [configuration
+file](Configuration-File) using the `fleet_profiles` field.
