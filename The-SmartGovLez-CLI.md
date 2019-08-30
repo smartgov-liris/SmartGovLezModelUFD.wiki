@@ -145,3 +145,27 @@ otherwise a compact syntax is used.
 Also, [Standard outputs](Standard-Outputs) are writte to the `[outputDir]/init`
 directory at the end of the initialization process, just as the [init](#Init)
 task does.
+
+## Tile
+
+```
+usage: smartgovlez roads -a <file> [-h] -n <file> -o <file> [-p] [-s <arg>]
+Build JSON tiles with pollution values from simulation output.
+ -a,--arcs-file <file>      JSON arcs file, output of "run"
+ -h,--help                  Displays this help message
+ -n,--nodes-file <file>     JSON initial nodes file
+ -o,--tiles-output <file>   JSON output tiles
+ -p,--pretty-print          Enables pretty JSON printing
+ -s,--tile-size <arg>       Tile size in meter
+```
+
+The `tile` task can be used to generate [pollution tiles
+output](Tile-Map-Generation) from the [output polluted arcs](Standard-Outputs#Arcs).
+
+- `--arcs-file` : the output arc file path
+- `--nodes-file` : the output nodes file path
+- `--tiles-output` : json file output path
+- `--tile-size` : The size of the generated tiles, in meter
+- `--pretty-print` : If enabled, the json output file will be indented
+
+
