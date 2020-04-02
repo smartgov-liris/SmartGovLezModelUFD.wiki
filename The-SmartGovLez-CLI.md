@@ -121,7 +121,7 @@ Run the simutation, with the specified configuration.
  -c,--config-file <file>   Input configuration file
  -h,--help                 Displays this help message
  -p,--pretty-print         Enables JSON pretty printing
- -t,--max-ticks <int>      Max ticks
+ -t,--max-ticks <int>      Max ticks (1 tick = 1 second)
 
 Raw results are written to the <outputDir>/simulation folder.
 The simulation runs until max ticks count as been reached (default to 10
