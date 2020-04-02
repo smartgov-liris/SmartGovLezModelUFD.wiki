@@ -77,7 +77,7 @@ The generated files might then be used as an input for the following processes.
 
 ## Init
 ```
-usage: smartgovlez [-c <file>] [-h]
+usage: smartgovlez init [-c <file>] [-h]
 Run the initialization process, without launching the simulation.
  -c,--config-file <file>   Input configuration file
  -h,--help                 Displays this help message
@@ -149,7 +149,7 @@ task does.
 ## Tile
 
 ```
-usage: smartgovlez roads -a <file> [-h] -n <file> -o <file> [-p] [-s <arg>]
+usage: smartgovlez tile -a <file> [-h] -n <file> -o <file> [-p] [-s <arg>]
 Build JSON tiles with pollution values from simulation output.
  -a,--arcs-file <file>      JSON arcs file, output of "run"
  -h,--help                  Displays this help message
